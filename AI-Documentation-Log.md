@@ -34,7 +34,7 @@ The student also supplied the full assignment requirements for a three-page prof
 | Problem found | Correction made |
 |---|---|
 | The navigation did not match on all three pages. The homepage had a different set of links and labels. | Updated all three pages to use Home, Plant Care, About, and Rescue menu in the same order. The active page now has `aria-current="page"`. |
-| Some small text colors were slightly below the 4.5:1 WCAG AA target, and one large heading accent was slightly below 3:1 on its background. | Darkened the shared muted text color, card paragraph text, image-note label color, and heading accent. |
+| Some small text colors were slightly below the 4.5:1 WCAG AA target, and one large heading accent was slightly below 3:1 on its background. | Darkened the shared muted text color, tiny hero caption, handwritten-style story text, card paragraph text, image-note label color, and heading accent. |
 | The site still needs a real browser/device check before submission. | This is still pending; do not mark it as passed until it has been completed. |
 
 ## Contrast checks performed on the stylesheet
@@ -45,6 +45,9 @@ The following foreground/background combinations were checked after the CSS chan
 - Muted text `#56665b` on the pale green background `#edf0df`: **5.26:1**.
 - Card paragraph text `#46564a` on the peach card `#f3c6a8`: **5.00:1**.
 - Green heading accent `#728650` on the pale green background `#edf0df`: **3.46:1**.
+- Small hero caption `#56665b` on the pale green artwork background `#e7ebd5`: **5.00:1**.
+- Handwritten-style story text `#566b43` on the paper background `#fffdf5`: **5.76:1**.
+- Card paragraph text `#46564a` on the lavender `#dcd5ed`, blue `#c8dce0`, and light-green `#dce8a8` cards: **5.49:1**, **5.49:1**, and **6.00:1**, respectively.
 
 These calculations cover the listed combinations only; they are not a full automated accessibility audit of every element.
 
