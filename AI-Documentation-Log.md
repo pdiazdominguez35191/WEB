@@ -51,6 +51,10 @@ The following foreground/background combinations were checked after the CSS chan
 
 These calculations cover the listed combinations only; they are not a full automated accessibility audit of every element.
 
+## Source-level checks completed
+
+A source review confirmed that each page has exactly one `h1`, each page has the same four navigation links, each page identifies its current navigation item with `aria-current="page"`, all eight image elements across the site include alt text, the Plant Care page has an iframe title and a separate YouTube text link, the pages have no duplicate IDs, and the same-page fragment links point to IDs that exist. The stylesheet includes phone/tablet breakpoints and a reduced-motion preference. These are code checks, not a substitute for opening and testing the published site in a browser.
+
 ## Student review and testing still required
 
 The student should read the wording, review the code, and personally complete the browser checks below. Do not change Pending to Passed until the test is actually completed.
