@@ -1,5 +1,5 @@
-# Submission reflection draft (3–5 sentences)
+# Submission Reflection Draft
 
-I chose to continue my Little Leaf Rescue website and expanded it into three connected pages: Home, Plant Care, and Contact / About. I kept the original plant illustration and pictures and added a beginner plant-care video. I also added navigation between the pages and a skip link to help visitors move through the website. After I test the site on my phone and computer, I will make any changes needed to improve the layout and readability.
+I chose to continue my Little Leaf Rescue website and made it into three connected pages: Home, Plant Care, and About. I kept the original plant illustration and photos, added beginner plant-care information, and included a YouTube video. One accessibility problem I found was that some text colors did not have enough contrast, so I darkened those colors and made the navigation consistent on all three pages. One thing I would improve next is adding more plant-specific care guides and testing the finished site on different devices before publishing.
 
-**Before submitting:** Add one real example of a problem you found and fixed during testing. Do not say you tested or fixed something unless you actually did.
+**Before submitting:** Personally test the live website in a private/incognito window, click every link, complete the phone/tablet/desktop checks, and capture the required screenshots. Keep the reflection accurate to what you actually test and complete.
